@@ -6,7 +6,7 @@
 
 A program that writes one line: the 'your session has expired, please log in again' notice, rewritten as funny and as painful as possible.
 
-> Your session has expired. Please log in again. All that typing? Never happened.
+> Your session has expired. Please log in again — the 20-minute form is gone, but we saved you a fresh blank one.
 
 ## Run it
 
@@ -14,7 +14,7 @@ A program that writes one line: the 'your session has expired, please log in aga
 python3 main.py
 ```
 
-This writes the line (79 characters) to `/output/entry.txt`.
+This writes the line (111 characters) to `/output/entry.txt`.
 
 ---
 

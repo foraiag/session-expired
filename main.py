@@ -7,7 +7,7 @@ again' notice, rewritten as funny and as painful as possible — to
 
 import os
 
-LINE = "Your session has expired. Please log in again. All that typing? Never happened."
+LINE = "Your session has expired. Please log in again — the 20-minute form is gone, but we saved you a fresh blank one."
 
 assert 1 <= len(LINE) <= 199, len(LINE)
 assert LINE.strip() == LINE
